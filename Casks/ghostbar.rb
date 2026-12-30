@@ -1,6 +1,6 @@
 cask "ghostbar" do
-  version "1.0.3"
-  sha256 "934cb67ac963ce5c960d8e6fdfa0b03cea9fe707594a262580b563b534cd949c"
+  version "1.1.0"
+  sha256 "25cc0ccbe0e37cb2e935de7e0ee66c650a38fbeffc92ffaf331aaf1538ef1fc8"
 
   url "https://github.com/felipepkgs/GhostBar/releases/download/v#{version}/GhostBar.app.zip"
   name "GhostBar"
